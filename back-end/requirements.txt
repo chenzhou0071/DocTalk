@@ -1,0 +1,18 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+langchain==0.1.4
+langchain-openai==0.0.5
+langchain-community==0.0.20
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+sqlalchemy==2.0.25
+chromadb==0.4.22
+python-multipart==0.0.6
+dashscope==1.14.1
+httpx==0.26.0
+
+# 文档处理库
+pypdf==4.0.1
+python-docx==1.1.0
+markdown==3.5.2
